@@ -1,5 +1,3 @@
-# 2) What to edit (and where it shows up)
-
 You’ll mostly edit small JSON/CSV files in `assets/data`.  
 Images live in `assets/img`.
 
