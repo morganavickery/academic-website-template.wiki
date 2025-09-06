@@ -1,5 +1,3 @@
-# 1) Make your own copy (no-code)
-
 You’ll create your own copy of this template and publish it for free with GitHub Pages.
 
 ## A. Get the files
